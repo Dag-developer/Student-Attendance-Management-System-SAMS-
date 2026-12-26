@@ -96,7 +96,7 @@ SAMS/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git@github.com:Dag-developer/Student-Attendance-Management-System-SAMS-.git
 ```
 
 ### 2. Navigate to the project

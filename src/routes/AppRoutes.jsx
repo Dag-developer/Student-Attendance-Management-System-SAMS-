@@ -1,0 +1,48 @@
+import { Routes, Route, Navigate } from "react-router-dom";
+
+import Login from "../pages/auth/Login";
+import AdminDashboard from "../pages/admin/Dashboard";
+import TeacherDashboard from "../pages/teacher/Dashboard";
+import StudentDashboard from "../pages/student/Dashboard";
+import DashboardLayout from "../layouts/DashboardLayout";
+import NotFound from "../pages/NotFound";
+
+function AppRoutes() {
+  return (
+    <Routes>
+      <Route path="/" element={<Navigate to="/login" replace />} />
+      <Route path="/login" element={<Login />} />
+
+      <Route
+        path="/admin/dashboard"
+        element={
+          <DashboardLayout>
+            <AdminDashboard />
+          </DashboardLayout>
+        }
+      />
+
+      <Route
+        path="/teacher/dashboard"
+        element={
+          <DashboardLayout>
+            <TeacherDashboard />
+          </DashboardLayout>
+        }
+      />
+
+      <Route
+        path="/student/dashboard"
+        element={
+          <DashboardLayout>
+            <StudentDashboard />
+          </DashboardLayout>
+        }
+      />
+
+      <Route path="*" element={<NotFound />} />
+    </Routes>
+  );
+}
+
+export default AppRoutes;

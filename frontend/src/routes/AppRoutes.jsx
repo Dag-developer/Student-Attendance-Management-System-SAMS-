@@ -12,6 +12,7 @@ import Teachers from "../pages/admin/Teachers";
 import Courses from "../pages/admin/Courses";
 import Reports from "../pages/admin/Reports";
 import Notifications from "../pages/admin/Notifications";
+import Settings from "../pages/admin/Settings";
 function AppRoutes() {
   return (
     <Routes>
@@ -92,6 +93,15 @@ function AppRoutes() {
     </DashboardLayout>
   }
 />
+<Route
+  path="/admin/settings"
+  element={
+    <DashboardLayout>
+      <Settings />
+    </DashboardLayout>
+  }
+/>
+
 
       <Route path="*" element={<NotFound />} />
     </Routes>

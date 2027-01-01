@@ -11,6 +11,7 @@ import Attendance from "../pages/admin/Attendance";
 import Teachers from "../pages/admin/Teachers";
 import Courses from "../pages/admin/Courses";
 import Reports from "../pages/admin/Reports";
+import Notifications from "../pages/admin/Notifications";
 function AppRoutes() {
   return (
     <Routes>
@@ -80,6 +81,14 @@ function AppRoutes() {
   element={
     <DashboardLayout>
       <Reports />
+    </DashboardLayout>
+  }
+/>
+<Route
+  path="/admin/notifications"
+  element={
+    <DashboardLayout>
+      <Notifications />
     </DashboardLayout>
   }
 />

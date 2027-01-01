@@ -8,6 +8,7 @@ import DashboardLayout from "../layouts/DashboardLayout";
 import NotFound from "../pages/NotFound";
 import Students from "../pages/admin/Students";
 import Attendance from "../pages/admin/Attendance";
+import Teachers from "../pages/admin/Teachers";
 function AppRoutes() {
   return (
     <Routes>
@@ -53,6 +54,14 @@ function AppRoutes() {
   element={
     <DashboardLayout>
       <Attendance />
+    </DashboardLayout>
+  }
+/>
+<Route
+  path="/admin/teachers"
+  element={
+    <DashboardLayout>
+      <Teachers />
     </DashboardLayout>
   }
 />
